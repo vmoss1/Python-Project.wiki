@@ -1,0 +1,39 @@
+1. Boards - CRUD
+
+   View Created Boards:
+     Created boards are viewable by the user.
+   Create Kanban-Style Boards:
+     Boards can be created in a Kanban-Style by the user.
+   Edit Boards:
+     Boards can be edited/updated by the user.
+   Delete Boards:
+     Boards can be deleted by the user.
+
+2. Lists - CRUD
+
+   View Lists:
+     Lists are viewable on boards and in their subcategory.
+   Create Lists:
+     Lists can be created on boards as well as in their subcategory.
+   Update Lists:
+     Lists can be updated/edited by the user.
+   Delete Lists:
+     Lists can be deleted by the user.
+
+3. Cards - CRD
+
+   View Cards:
+     Cards are viewable by the user on boards and lists.
+   Create Cards:
+     Cards can be created by the user on both boards and lists.
+   Delete Cards:
+     Cards can be deleted by the user. 
+
+4. Comments - CRD
+
+   View Comments:
+      The user can view comments on cards.
+   Create Comments:
+      The user can create comments on cards.
+   Delete Comments:
+     The user can delete comments on cards.
