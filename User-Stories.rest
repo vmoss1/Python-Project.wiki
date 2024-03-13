@@ -1,0 +1,43 @@
+As a logged-in and registered user,
+   I want to effectively manage boards, lists, cards, and comments on Trello
+   So that I can organize my projects and collaborate efficiently with my team.
+
+  Acceptance Criteria:
+
+Boards:
+
+   View Created Boards:
+     I can see the boards I have created.
+   Create Kanban-Style Boards:
+     I can create boards in a Kanban-style layout.
+   Edit Boards:
+     I can update/edit existing boards.
+   Delete Boards:
+     I can delete boards that are no longer needed.
+Lists:
+
+   View Lists:
+      I can view lists on boards and within their respective categories.
+   Create Lists:
+      I can create new lists on boards or within their categories.
+   Update Lists:
+      I can edit/update existing lists as needed.
+   Delete Lists:
+      I can delete lists that are no longer required.
+Cards:
+
+   View Cards:
+      I can see all cards on boards and lists.
+   Create Cards:
+      I can create new cards on boards or lists.
+   Delete Cards:
+     I can delete cards that are no longer relevant.
+
+Comments:
+
+   View Comments:
+      I can view comments associated with cards.
+   Create Comments:
+     I can add comments to cards to provide updates or discuss details.
+   Delete Comments:
+     I can remove comments that are no longer necessary.
