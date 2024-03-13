@@ -1,5 +1,5 @@
 As a logged-in and registered user,
-   I want to effectively manage boards, lists, cards, and comments on Trello
+   I want to effectively manage boards, lists, cards, and comments on 
    So that I can organize my projects and collaborate efficiently with my team.
 
   Acceptance Criteria:
